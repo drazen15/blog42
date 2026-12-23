@@ -15,6 +15,7 @@ if (container) {
       },
       dark: 'auto',
       comment: true,
+      noRss: true,
       imageUploader: false,
       search: false,
       emoji: false,
