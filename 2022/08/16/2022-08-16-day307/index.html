@@ -212,6 +212,12 @@
     </span>
 
   
+    
+      <span class="post-meta-item">
+        <a href="#comments" itemprop="discussionUrl">评论 <span class="waline-comment-count" itemprop="commentCount"></span></a>
+      </span>
+    
+  
 </div>
 
         </div>
@@ -265,6 +271,26 @@
 
 
 
+    
+    
+      <section class="comments" id="comments" aria-labelledby="comments-heading">
+        <h2 id="comments-heading">写评论</h2>
+        <link rel="stylesheet" href="/vendor/waline/3.18.0/waline.css">
+        <style>
+          #waline { --waline-theme-color: #444; --waline-active-color: #111; }
+          #waline a { border-bottom: 0; }
+          #comments-heading { font-size: 1.25rem; font-weight: 500; }
+          @media (prefers-color-scheme: dark) {
+            #waline { --waline-theme-color: #b8c6d4; --waline-active-color: #e1e7ed; }
+            #waline .wl-btn.primary { color: #222; }
+          }
+        </style>
+        <div id="waline" data-server="https://waline-blog42.vercel.app" data-client="/vendor/waline/3.18.0/waline.js">正在加载评论…</div>
+        <noscript>请启用 JavaScript 查看评论。</noscript>
+        <script type="module" src="/js/blog-comments.js"></script>
+      </section>
+    
+  
 </div>
   </main>
 
