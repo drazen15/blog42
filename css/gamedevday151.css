@@ -1,0 +1,54 @@
+.post-body .day151-scenes {
+  margin: 26px 0 36px;
+}
+.day151-scenes .pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.post-body .day151-scenes a {
+  display: block;
+  border: 0;
+  cursor: zoom-in;
+}
+.day151-scenes a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.post-body .day151-scenes img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+.day151-scenes figcaption {
+  text-align: center;
+  font-size: .84em;
+  color: #888;
+  margin: 6px auto 0;
+  line-height: 1.6;
+}
+@media (max-width: 560px) {
+  .day151-scenes .pair { gap: 4px; }
+  .day151-scenes#night .pair { grid-template-columns: 1fr; }
+}
+body:has(.day151-viewer[open]) { overflow: hidden; }
+.day151-viewer {
+  padding: 0;
+  border: 0;
+  max-width: 98vw;
+  max-height: 98vh;
+  background: transparent;
+  cursor: zoom-out;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  line-height: 2;
+}
+.day151-viewer::backdrop { background: rgba(6, 9, 14, .94); }
+.day151-viewer img {
+  max-width: 96vw;
+  max-height: 90vh;
+  max-height: 90dvh;
+  object-fit: contain;
+}
