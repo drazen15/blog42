@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon.svg">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha256-XOqroi11tY4EFQMR9ZYwZWKj5ZXiftSx36RRuC3anlA=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"blog.42.xyz","root":"/","images":"/images","scheme":"Muse","darkmode":"ture","version":"8.20.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"copycode":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"}}</script><script src="/js/config.js"></script>
+
+    <meta name="description" content="昨天刚写完博客，说我一直没有耐心自己跑地图。 今天看了一下测试记录，从长安出发，33章主线剧情都跑完了，从18岁一直玩到了100岁。 当然，还是Codex跑的。 我发现了一个特别有意思的事情。这次一共做了131个主线任务，跑到任务地点按了655次E键。 655除以131，等于5。 我又去翻了一下每个任务的记录，还真是每个任务都按了5次。 做了这么多年的产品经理，流程设计得还是挺规范的。  8月1号">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GameDev Day 152">
+<meta property="og:url" content="https://blog.42.xyz/2026/12/30/2026-12-30-gamedevday152/index.html">
+<meta property="og:site_name" content="钢铁是怎样没有炼成的">
+<meta property="og:description" content="昨天刚写完博客，说我一直没有耐心自己跑地图。 今天看了一下测试记录，从长安出发，33章主线剧情都跑完了，从18岁一直玩到了100岁。 当然，还是Codex跑的。 我发现了一个特别有意思的事情。这次一共做了131个主线任务，跑到任务地点按了655次E键。 655除以131，等于5。 我又去翻了一下每个任务的记录，还真是每个任务都按了5次。 做了这么多年的产品经理，流程设计得还是挺规范的。  8月1号">
+<meta property="og:locale">
+<meta property="article:published_time" content="2026-12-30T06:07:00.000Z">
+<meta property="article:modified_time" content="2026-12-30T06:30:48.053Z">
+<meta property="article:author" content="Roy Wang">
+<meta property="article:tag" content="周星驰">
+<meta property="article:tag" content="DayX">
+<meta property="article:tag" content="喜剧之王">
+<meta property="article:tag" content="花样年华">
+<meta property="article:tag" content="习武两百年">
+<meta property="article:tag" content="Codex">
+<meta property="article:tag" content="数值设计">
+<meta property="article:tag" content="战斗设计">
+<meta property="article:tag" content="Game Dev">
+<meta property="article:tag" content="Bug">
+<meta property="article:tag" content="游戏性">
+<meta property="article:tag" content="任务设计">
+<meta property="article:tag" content="剧情">
+<meta property="article:tag" content="王家卫">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://blog.42.xyz/2026/12/30/2026-12-30-gamedevday152/">
+
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-Hans","comments":true,"permalink":"https://blog.42.xyz/2026/12/30/2026-12-30-gamedevday152/","path":"2026/12/30/2026-12-30-gamedevday152/","title":"GameDev Day 152"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>GameDev Day 152 | 钢铁是怎样没有炼成的</title>
+  
+
+
+
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="Toggle navigation bar" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">钢铁是怎样没有炼成的</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">什么都做不好，图书馆管理员，废柴，悲观主义者</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="Search" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags<span class="badge">819</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>Categories<span class="badge">10</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">453</span></a></li><li class="menu-item menu-item-photos"><a href="/media/" rel="section"><i class="fa fa-images fa-fw"></i>Photos</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          Table of Contents
+        </li>
+        <li class="sidebar-nav-overview">
+          Overview
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Roy Wang"
+      src="/images/avatar.jpg">
+  <p class="site-author-name" itemprop="name">Roy Wang</p>
+  <div class="site-description" itemprop="description">80后，在上海、杭州、苏州</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">453</span>
+          <span class="site-state-item-name">posts</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">10</span>
+        <span class="site-state-item-name">categories</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">819</span>
+        <span class="site-state-item-name">tags</span></a>
+      </div>
+  </nav>
+</div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-Hans">
+    <link itemprop="mainEntityOfPage" href="https://blog.42.xyz/2026/12/30/2026-12-30-gamedevday152/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.jpg">
+      <meta itemprop="name" content="Roy Wang">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="钢铁是怎样没有炼成的">
+      <meta itemprop="description" content="80后，在上海、杭州、苏州">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="GameDev Day 152 | 钢铁是怎样没有炼成的">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          GameDev Day 152
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">Posted on</span>
+
+      <time title="Created: 2026-12-30 14:07:00" itemprop="dateCreated datePublished" datetime="2026-12-30T14:07:00+08:00">2026-12-30</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">In</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Game/" itemprop="url" rel="index"><span itemprop="name">Game</span></a>
+        </span>
+          , 
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Wuxia/" itemprop="url" rel="index"><span itemprop="name">Wuxia</span></a>
+        </span>
+    </span>
+
+  
+    
+      <span class="post-meta-item">
+        <a href="#comments" itemprop="discussionUrl">评论 <span class="waline-comment-count" itemprop="commentCount"></span></a>
+      </span>
+    
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>昨天刚写完博客，说我一直没有耐心自己跑地图。</p>
+<p>今天看了一下测试记录，从长安出发，33章主线剧情都跑完了，从18岁一直玩到了100岁。</p>
+<p>当然，还是Codex跑的。</p>
+<p>我发现了一个特别有意思的事情。这次一共做了131个主线任务，跑到任务地点按了655次E键。</p>
+<p>655除以131，等于5。</p>
+<p>我又去翻了一下每个任务的记录，还真是每个任务都按了5次。</p>
+<p>做了这么多年的产品经理，流程设计得还是挺规范的。</p>
+<hr>
+<p>8月1号开始做习武两百年，马上就5个月了。想了一下，接下来3个月主要做这么几件事情。</p>
+<p>1月份主要是重新修订任务和剧情。</p>
+<p>我希望《习武两百年》的剧情和对白，能有点周星驰和王家卫电影的味道。</p>
+<p>这两个人的电影我看了太多遍了，有些台词说了上半句，我就能接上下半句。所以我也想把很多很多我喜欢的经典台词和桥段放到游戏里面。</p>
+<p>不过后来想想，《喜剧之王》里面的那句“我养你啊”，如果是长安城里最有钱的人说的，和尹天仇说的，完全是两回事。</p>
+<p>还有《花样年华》里面的那句“如果我多一张船票，你会不会跟我一起走？”</p>
+<p>按照我现在设计任务的水平，估计就是让我跑一趟码头，买两张船票回来。</p>
+<p>他俩缺的是一张船票吗？</p>
+<p>我还是想多做一些有点深度的任务。</p>
+<p>比如武侠小说里面经常说的，为朋友两肋插刀。</p>
+<p>18岁的时候，一个人，一把剑，朋友有难，当然要去啊。</p>
+<p>到了40岁，上有老下有小，明知道这一趟去了很有可能就回不来了，还去不去？</p>
+<p>不去就不讲义气了？去了，家里人怎么办？</p>
+<p>我觉得从18岁一直玩到100岁，挺有意思的一点就是，同样一个人，碰到同样一件事情，18岁和40岁可能会做出完全不同的选择。</p>
+<p>当然也不用每个任务都搞得这么纠结，有些任务能让我哈哈大笑一下就挺好的。</p>
+<p>我最希望的是，任务早就做完了，过了十几年再路过襄阳，突然想起来，哎，当年认识的那个谁，后来怎么样了？</p>
+<p>然后自己跑过去看看。</p>
+<p>这个时候我倒是不嫌跑图麻烦了。</p>
+<hr>
+<p>2月份重点搞战斗系统，还有其他配套的系统，物品、武器、药品、坐骑等等。</p>
+<p>昨天说拿着一把木剑，8天拿了3个冠军。后来想想，我在对手的血量后面加个0，估计80天也拿不了冠军了。</p>
+<p>那有什么意思呢？</p>
+<p>今天看了一下第17章和韩烈交手的测试，同样打32次，优先用破势，赢了6次。看对方出什么招再决定怎么打，赢了28次。</p>
+<p>Codex知道韩烈在蓄力，可以趁机上去揍他。问题是我坐在电脑前面，能不能看出来他在蓄力？</p>
+<p>所以人物的动作也得跟着改。光韩烈的一套开碑手，4招，每招4帧，就画了16张图。</p>
+<p>还有一个问题，昨天说抄两个小时的书可以赚8文钱。那我赚了钱干嘛呢？</p>
+<p>这次有个测试存档，21岁的时候花了5文钱买干粮，身上还剩7文钱。后面一直跟着主线走，没再去打工，也没做生意。</p>
+<p>100岁了，身上还是7文钱。</p>
+<p>我做了那么多可以赚钱的事情，开店、跑商、种地、钓鱼等等，结果人家带着7文钱就把游戏打完了。</p>
+<p>比如从长安走到襄阳，走了好几天，下次再让我走回去，我是不是就想买匹马了？</p>
+<p>看上了一匹马，还差20文钱，把包里那把剑卖了正好够。</p>
+<p>问题是我练了半天的剑法，剑卖了，路上遇到劫道的怎么办？好不容易打赢了，受了伤，包里连一瓶金创药都没有。</p>
+<p>算了，我还是去搬箱子吧。</p>
+<p>之前做坐骑系统的时候，我一口气搞了160种马。</p>
+<p>现在我比较关心的是，我得搬多少个箱子才买得起一匹马，买完了还有没有钱买药。</p>
+<hr>
+<p>3月份如果进度理想的话，应该可以找几个朋友试玩一下。</p>
+<p>不过按照我之前预估工作量的水平，估计3月份还在修Bug，或者做游戏优化。</p>
+<p>比如这次测第13章，打架的时候，游戏提示你用闪避。</p>
+<p>闪避在哪儿呢？</p>
+<p>那个按钮叫轻功。</p>
+<p>这个已经改了。我自己玩很有可能都发现不了这个问题，轻功可以用来闪避，我当然知道。</p>
+<p>还有一个抄了一辈子书的测试存档，到了100岁，存一次档要7秒钟。后来优化了一下，缩短到1秒多。接下来还得看看玩得越久，进出房子、切换地图、存档读档会不会越来越慢。</p>
+<p>我倒是挺想看看别人怎么玩这个游戏的。到时候我就坐在旁边，尽量不说话。</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/%E5%91%A8%E6%98%9F%E9%A9%B0/" rel="tag"># 周星驰</a>
+              <a href="/tags/DayX/" rel="tag"># DayX</a>
+              <a href="/tags/%E5%96%9C%E5%89%A7%E4%B9%8B%E7%8E%8B/" rel="tag"># 喜剧之王</a>
+              <a href="/tags/%E8%8A%B1%E6%A0%B7%E5%B9%B4%E5%8D%8E/" rel="tag"># 花样年华</a>
+              <a href="/tags/%E4%B9%A0%E6%AD%A6%E4%B8%A4%E7%99%BE%E5%B9%B4/" rel="tag"># 习武两百年</a>
+              <a href="/tags/Codex/" rel="tag"># Codex</a>
+              <a href="/tags/%E6%95%B0%E5%80%BC%E8%AE%BE%E8%AE%A1/" rel="tag"># 数值设计</a>
+              <a href="/tags/%E6%88%98%E6%96%97%E8%AE%BE%E8%AE%A1/" rel="tag"># 战斗设计</a>
+              <a href="/tags/Game-Dev/" rel="tag"># Game Dev</a>
+              <a href="/tags/Bug/" rel="tag"># Bug</a>
+              <a href="/tags/%E6%B8%B8%E6%88%8F%E6%80%A7/" rel="tag"># 游戏性</a>
+              <a href="/tags/%E4%BB%BB%E5%8A%A1%E8%AE%BE%E8%AE%A1/" rel="tag"># 任务设计</a>
+              <a href="/tags/%E5%89%A7%E6%83%85/" rel="tag"># 剧情</a>
+              <a href="/tags/%E7%8E%8B%E5%AE%B6%E5%8D%AB/" rel="tag"># 王家卫</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2026/12/29/2026-12-29-meishunyuchangsheng/" rel="prev" title="美顺与长生">
+                  <i class="fa fa-angle-left"></i> 美顺与长生
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+    
+    
+      <section class="comments" id="comments" aria-labelledby="comments-heading">
+        <h2 id="comments-heading">写评论</h2>
+        <link rel="stylesheet" href="/vendor/waline/3.18.0/waline.css">
+        <style>
+          #waline { --waline-theme-color: #444; --waline-active-color: #111; }
+          #waline a { border-bottom: 0; }
+          #comments-heading { font-size: 1.25rem; font-weight: 500; }
+          @media (prefers-color-scheme: dark) {
+            #waline { --waline-theme-color: #b8c6d4; --waline-active-color: #e1e7ed; }
+            #waline .wl-btn.primary { color: #222; }
+          }
+        </style>
+        <div id="waline" data-server="https://comment.42.xyz" data-client="/vendor/waline/3.18.0/waline.js">正在加载评论…</div>
+        <noscript>请启用 JavaScript 查看评论。</noscript>
+        <script type="module" src="/js/blog-comments.js"></script>
+      </section>
+    
+  
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Roy Wang</span>
+  </div>
+  <div class="powered-by">Powered by <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a>
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="Back to top">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
+<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/motion.js"></script><script src="/js/sidebar.js"></script><script src="/js/next-boot.js"></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+</body>
+</html>
