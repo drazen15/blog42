@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon.svg">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha256-XOqroi11tY4EFQMR9ZYwZWKj5ZXiftSx36RRuC3anlA=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"blog.42.xyz","root":"/","images":"/images","scheme":"Muse","darkmode":"ture","version":"8.20.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"copycode":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"}}</script><script src="/js/config.js"></script>
+
+    <meta name="description" content="今天八月一号，新的flag，到年底还有5个月，看看能做个什么出来。  这是我在第一天的博客里写的第一句话。 今天12月31号，年底了。正好5个月，第153天。 7月30号给游戏取了个名字，叫《习武两百年》。当时想的是做个小人物，在江湖里过日子。 隔了两天，跟着Codex一点点学Godot，场景、节点、坐标，不到两个小时做了个灰盒原型。翻了翻那天给自己定的目标，其中有两条。  有三个npc攻击np">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GameDev Day 153 · 周星星">
+<meta property="og:url" content="https://blog.42.xyz/2026/12/31/2026-12-31-gamedevday153/index.html">
+<meta property="og:site_name" content="钢铁是怎样没有炼成的">
+<meta property="og:description" content="今天八月一号，新的flag，到年底还有5个月，看看能做个什么出来。  这是我在第一天的博客里写的第一句话。 今天12月31号，年底了。正好5个月，第153天。 7月30号给游戏取了个名字，叫《习武两百年》。当时想的是做个小人物，在江湖里过日子。 隔了两天，跟着Codex一点点学Godot，场景、节点、坐标，不到两个小时做了个灰盒原型。翻了翻那天给自己定的目标，其中有两条。  有三个npc攻击np">
+<meta property="og:locale">
+<meta property="og:image" content="https://blog.42.xyz/2026/12/31/2026-12-31-gamedevday153/images/zhouxingxing.png">
+<meta property="og:image" content="https://blog.42.xyz/2026/12/31/2026-12-31-gamedevday153/images/wuhui.png">
+<meta property="article:published_time" content="2026-12-31T09:07:00.000Z">
+<meta property="article:modified_time" content="2026-12-31T09:20:23.980Z">
+<meta property="article:author" content="Roy Wang">
+<meta property="article:tag" content="周星驰">
+<meta property="article:tag" content="DayX">
+<meta property="article:tag" content="习武两百年">
+<meta property="article:tag" content="Godot">
+<meta property="article:tag" content="Codex">
+<meta property="article:tag" content="Game Dev">
+<meta property="article:tag" content="地图">
+<meta property="article:tag" content="周星星">
+<meta property="article:tag" content="剧情">
+<meta property="article:tag" content="何金银">
+<meta property="article:tag" content="API助手">
+<meta property="article:tag" content="年终总结">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://blog.42.xyz/2026/12/31/2026-12-31-gamedevday153/images/zhouxingxing.png">
+
+
+<link rel="canonical" href="https://blog.42.xyz/2026/12/31/2026-12-31-gamedevday153/">
+
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-Hans","comments":true,"permalink":"https://blog.42.xyz/2026/12/31/2026-12-31-gamedevday153/","path":"2026/12/31/2026-12-31-gamedevday153/","title":"GameDev Day 153 · 周星星"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>GameDev Day 153 · 周星星 | 钢铁是怎样没有炼成的</title>
+  
+
+
+
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="Toggle navigation bar" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">钢铁是怎样没有炼成的</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">什么都做不好，图书馆管理员，废柴，悲观主义者</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="Search" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags<span class="badge">846</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>Categories<span class="badge">10</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">455</span></a></li><li class="menu-item menu-item-photos"><a href="/media/" rel="section"><i class="fa fa-images fa-fw"></i>Photos</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          Table of Contents
+        </li>
+        <li class="sidebar-nav-overview">
+          Overview
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Roy Wang"
+      src="/images/avatar.jpg">
+  <p class="site-author-name" itemprop="name">Roy Wang</p>
+  <div class="site-description" itemprop="description">80后，在上海、杭州、苏州</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">455</span>
+          <span class="site-state-item-name">posts</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">10</span>
+        <span class="site-state-item-name">categories</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">846</span>
+        <span class="site-state-item-name">tags</span></a>
+      </div>
+  </nav>
+</div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-Hans">
+    <link itemprop="mainEntityOfPage" href="https://blog.42.xyz/2026/12/31/2026-12-31-gamedevday153/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.jpg">
+      <meta itemprop="name" content="Roy Wang">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="钢铁是怎样没有炼成的">
+      <meta itemprop="description" content="80后，在上海、杭州、苏州">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="GameDev Day 153 · 周星星 | 钢铁是怎样没有炼成的">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          GameDev Day 153 · 周星星
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">Posted on</span>
+
+      <time title="Created: 2026-12-31 17:07:00" itemprop="dateCreated datePublished" datetime="2026-12-31T17:07:00+08:00">2026-12-31</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">In</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Game/" itemprop="url" rel="index"><span itemprop="name">Game</span></a>
+        </span>
+          , 
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Wuxia/" itemprop="url" rel="index"><span itemprop="name">Wuxia</span></a>
+        </span>
+    </span>
+
+  
+    
+      <span class="post-meta-item">
+        <a href="#comments" itemprop="discussionUrl">评论 <span class="waline-comment-count" itemprop="commentCount"></span></a>
+      </span>
+    
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><blockquote>
+<p>今天八月一号，新的flag，到年底还有5个月，看看能做个什么出来。</p>
+</blockquote>
+<p>这是我在<a href="/2026/08/01/2026-08-01-gamedevday1/">第一天的博客</a>里写的第一句话。</p>
+<p>今天12月31号，年底了。正好5个月，第153天。</p>
+<p><a href="/2026/07/30/2026-07-30-youxikaifadagang/">7月30号</a>给游戏取了个名字，叫《习武两百年》。当时想的是做个小人物，在江湖里过日子。</p>
+<p>隔了两天，跟着Codex一点点学Godot，场景、节点、坐标，不到两个小时做了个灰盒原型。翻了翻那天给自己定的目标，其中有两条。</p>
+<blockquote>
+<p>有三个npc<br>攻击npc可以增加player数值</p>
+</blockquote>
+<p>周星星那时候还叫player。整个江湖连他一共四个人，我还鼓励他打另外三个。</p>
+<p>今天整理这几个月的截图和日志，翻到了<a href="/2026/08/04/2026-08-04-gamedevday4/">8月4号</a>的Godot运行记录。那天刚做了个闭关室，日志最后两行是这么写的。</p>
+<blockquote>
+<p>第 7449 年，年龄 7464<br>体魄 1863 | 真气 1862 | 悟性 1863 | 境界 1</p>
+</blockquote>
+<p>我往前翻了翻，17岁的时候境界就是1，练到7464岁，境界还是1。</p>
+<p><a href="/2026/09/02/2026-09-02-gamedevday33/">9月2号的博客</a>里写了这么一句。</p>
+<blockquote>
+<p>主角的名字我从风萧萧换成了周星星。</p>
+</blockquote>
+<img src="/2026/12/31/2026-12-31-gamedevday153/images/zhouxingxing.png" alt="周星星的身世，初入江湖的中窑庄来客" width="1600" height="900" loading="lazy" decoding="async">
+
+<hr>
+<p><a href="/2026/09/24/2026-09-24-gamedevday55/">9月24号</a>，我对自己买的GPT Pro是这么评价的。</p>
+<blockquote>
+<p>GPT我买了Pro版本，每个月100刀，发现根本用不完</p>
+</blockquote>
+<p><a href="/2026/10/19/2026-10-19-gamedevday80/">10月19号</a>。</p>
+<blockquote>
+<p>直接消耗了400%的Codex用量，用了3次重置，第4次马上要没了。</p>
+</blockquote>
+<p>中间隔了25天。</p>
+<p>那段时间一直在做地图。到<a href="/2026/11/07/2026-11-07-gamedevday99/">11月初</a>，计划做的100张大地图才做了16张，光房子、城墙、花花草草就拆了快3000个素材。</p>
+<p><a href="/2026/10/07/2026-10-07-gamedevday68/">10月份</a>周星星已经能往四个方向走了。后来我干脆先把整座城画出来，再把他放进去走。哪栋房子挡住他了，哪条路走着别扭，我就跟在他后面改。</p>
+<p>到年底，给周星星做了130张外景，2700多个内景，还加了春夏秋冬。</p>
+<p>最近又琢磨着怎么把API的赠送额度也用起来，在自己的Mac上搞了个独立的API助手。</p>
+<p>这一轮要查129张外景，前面6张已经过了一遍，今天下午把后面的交给了API助手。刚才写博客的时候，它正在后台查金陵秦淮文德街。</p>
+<p>把同一个地方夏天和冬天的图放在一起，一小块一小块地看。树叶掉了以后，树枝断没断，后面的墙和地砖有没有接上。哪里有问题，助手记下来，Codex可以接着做。</p>
+<p>只要电脑不休眠，连着网，项目盘还在，把网页和Codex都关了，它也能接着查。</p>
+<p>我还加了个提醒，一张图累计查够两个小时就提醒我一下。别到时候我这边习武两百年，它在金陵看了两百年的树。</p>
+<p>我也能腾出点时间想想，周星星逛到这里会干些什么。</p>
+<hr>
+<p>翻到<a href="/2026/11/08/2026-11-08-gamedevday100/">11月8号，第100天</a>，我写了这么一句。</p>
+<blockquote>
+<p>每个人都有一个武侠梦，每个人都有一个自己的江湖，每个人都想身骑白马仗剑走天涯。</p>
+</blockquote>
+<p>今天下午刚写了篇<a href="/2026/12/31/2026-12-31-shaonianwuxiadejiyi/">《少年武侠的记忆》</a>，说我小时候拿根树枝比划武功，还自己花钱买小人书，照着上面一招一式地练。</p>
+<p>白衣骏马，仗剑走天涯。</p>
+<p>回头看了看《习武两百年》今天的开局截图，想起我给周星星写的那段剧情。要是我来玩，估计他刚捡到的那把剑还没捂热，就让我给卖了。</p>
+<p>我小时候想去的那个江湖，现在交给周星星了。</p>
+<p>今天把宣纸对白和线装书的界面接到了Godot里。翻了翻测试截图，有一张挺有意思的。</p>
+<img src="/2026/12/31/2026-12-31-gamedevday153/images/wuhui.png" alt="长安十八坊，周星星站在教习孙不迟和跑腿伙计何金银中间" width="1600" height="900" loading="lazy" decoding="async">
+
+<p>长安十八坊，早上7点，下着小雨。</p>
+<p>18岁的周星星刚从中窑庄赶来参加武会，穿着一身茶褐色的衣服，带了把练习木剑，身上有20文钱。</p>
+<p>左边是教习孙不迟，右边是跑腿伙计何金银。</p>
+<p>你说我有多喜欢周星驰，周星星刚出门就碰到了何金银。</p>
+<p>周星星本来是去找孙不迟学武的。东边药棚传来一声惊呼，何金银手里的药包破了，药粉撒了一地，人也中了毒。</p>
+<p>周星星可以先去练功。要是决定管这桩闲事，从他接手救人开始，就只有6个小时了。</p>
+<p>找药棚的医者一验，是软筋毒。旁边的商贩有清毒散卖，30文一份。</p>
+<p>还差10文钱。</p>
+<p>往南走，路边的行囊里能捡到一把素铁剑。卖了剑就能凑够药钱，自己接着用木剑。</p>
+<p>这是写进游戏自动测试里的一种走法。</p>
+<p>我挺喜欢后面这一段。何金银缓过气来，低头把送货簿上的字一行行描清。过后还能找周星星帮个忙。</p>
+<p>「我刚缓过劲，劳烦你把这份货单送去东边的药棚，回来给我捎个话，成吗？」</p>
+<p>说实话，我小时候想着路上有人受欺负，自己能上去帮个忙，多少也是想露两手的。送货单估计嫌麻烦。</p>
+<p>现在我倒是挺希望周星星答应下来，跑完这一趟，记得回来给何金银捎个话。</p>
+<hr>
+<p>从18岁到100岁，七部33章的主线，程序已经跑通了。我自己还没从头到尾玩过一遍。</p>
+<p>明年1月份准备重新改剧情。今天翻到周星星100岁回中窑庄的那一段，里面有这么一句。</p>
+<blockquote>
+<p>老槐从树心里空了一半。孩子们围着树洞，听你讲从前。</p>
+</blockquote>
+<p>等我玩到这里，我想让周星星先讲讲他18岁那年在长安捡到的那把剑。</p>
+<p>小时候的我要是也挤在树洞旁边，肯定得问问他，那把剑使过几招。</p>
+<p>我想周星星大概会说，「一招也没使。我有个朋友叫何金银，那天他去送药……」</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/%E5%91%A8%E6%98%9F%E9%A9%B0/" rel="tag"># 周星驰</a>
+              <a href="/tags/DayX/" rel="tag"># DayX</a>
+              <a href="/tags/%E4%B9%A0%E6%AD%A6%E4%B8%A4%E7%99%BE%E5%B9%B4/" rel="tag"># 习武两百年</a>
+              <a href="/tags/Godot/" rel="tag"># Godot</a>
+              <a href="/tags/Codex/" rel="tag"># Codex</a>
+              <a href="/tags/Game-Dev/" rel="tag"># Game Dev</a>
+              <a href="/tags/%E5%9C%B0%E5%9B%BE/" rel="tag"># 地图</a>
+              <a href="/tags/%E5%91%A8%E6%98%9F%E6%98%9F/" rel="tag"># 周星星</a>
+              <a href="/tags/%E5%89%A7%E6%83%85/" rel="tag"># 剧情</a>
+              <a href="/tags/%E4%BD%95%E9%87%91%E9%93%B6/" rel="tag"># 何金银</a>
+              <a href="/tags/API%E5%8A%A9%E6%89%8B/" rel="tag"># API助手</a>
+              <a href="/tags/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/" rel="tag"># 年终总结</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2026/12/31/2026-12-31-shaonianwuxiadejiyi/" rel="prev" title="少年武侠的记忆">
+                  <i class="fa fa-angle-left"></i> 少年武侠的记忆
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+    
+    
+      <section class="comments" id="comments" aria-labelledby="comments-heading">
+        <h2 id="comments-heading">写评论</h2>
+        <link rel="stylesheet" href="/vendor/waline/3.18.0/waline.css">
+        <style>
+          #waline { --waline-theme-color: #444; --waline-active-color: #111; }
+          #waline a { border-bottom: 0; }
+          #comments-heading { font-size: 1.25rem; font-weight: 500; }
+          @media (prefers-color-scheme: dark) {
+            #waline { --waline-theme-color: #b8c6d4; --waline-active-color: #e1e7ed; }
+            #waline .wl-btn.primary { color: #222; }
+          }
+        </style>
+        <div id="waline" data-server="https://comment.42.xyz" data-client="/vendor/waline/3.18.0/waline.js">正在加载评论…</div>
+        <noscript>请启用 JavaScript 查看评论。</noscript>
+        <script type="module" src="/js/blog-comments.js"></script>
+      </section>
+    
+  
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Roy Wang</span>
+  </div>
+  <div class="powered-by">Powered by <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a>
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="Back to top">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
+<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/motion.js"></script><script src="/js/sidebar.js"></script><script src="/js/next-boot.js"></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+</body>
+</html>
