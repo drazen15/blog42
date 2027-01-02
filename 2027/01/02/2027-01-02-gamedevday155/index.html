@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon.svg">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha256-XOqroi11tY4EFQMR9ZYwZWKj5ZXiftSx36RRuC3anlA=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"blog.42.xyz","root":"/","images":"/images","scheme":"Muse","darkmode":"ture","version":"8.20.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"copycode":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"}}</script><script src="/js/config.js"></script>
+
+    <meta name="description" content="我在前几天的博客里贴了四张北海城南门的图，春夏秋冬各一张。 今天光是北海城的旧截图，就删了2046张，原来占了4.57GB。 上午九点多，放《习武两百年》工程的那块硬盘只剩下1.5GB了。我花了不少时间，跟Codex一起清理硬盘。 之前做四季的时候，每改一次地图，就让程序在游戏里截一批图。今天清理北海城的截图，每轮返工最后一次实测的图都留了下来。 我翻了一下，其中有一次实测就存了72张图。 怎么会">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GameDev Day 155">
+<meta property="og:url" content="https://blog.42.xyz/2027/01/02/2027-01-02-gamedevday155/index.html">
+<meta property="og:site_name" content="钢铁是怎样没有炼成的">
+<meta property="og:description" content="我在前几天的博客里贴了四张北海城南门的图，春夏秋冬各一张。 今天光是北海城的旧截图，就删了2046张，原来占了4.57GB。 上午九点多，放《习武两百年》工程的那块硬盘只剩下1.5GB了。我花了不少时间，跟Codex一起清理硬盘。 之前做四季的时候，每改一次地图，就让程序在游戏里截一批图。今天清理北海城的截图，每轮返工最后一次实测的图都留了下来。 我翻了一下，其中有一次实测就存了72张图。 怎么会">
+<meta property="og:locale">
+<meta property="og:image" content="https://blog.42.xyz/images/gamedevday155/street-spring.webp">
+<meta property="og:image" content="https://blog.42.xyz/images/gamedevday155/street-summer.webp">
+<meta property="og:image" content="https://blog.42.xyz/images/gamedevday155/street-autumn.webp">
+<meta property="og:image" content="https://blog.42.xyz/images/gamedevday155/street-winter.webp">
+<meta property="og:image" content="https://blog.42.xyz/images/gamedevday155/street-snow.webp">
+<meta property="og:image" content="https://blog.42.xyz/images/gamedevday155/street-winter.webp">
+<meta property="og:image" content="https://blog.42.xyz/images/gamedevday155/beihai-south-gate.jpg">
+<meta property="article:published_time" content="2027-01-02T10:28:00.000Z">
+<meta property="article:modified_time" content="2027-01-02T10:44:25.056Z">
+<meta property="article:author" content="Roy Wang">
+<meta property="article:tag" content="DayX">
+<meta property="article:tag" content="习武两百年">
+<meta property="article:tag" content="Godot">
+<meta property="article:tag" content="Codex">
+<meta property="article:tag" content="Game Dev">
+<meta property="article:tag" content="地图">
+<meta property="article:tag" content="四季">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://blog.42.xyz/images/gamedevday155/street-spring.webp">
+
+
+<link rel="canonical" href="https://blog.42.xyz/2027/01/02/2027-01-02-gamedevday155/">
+
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-Hans","comments":true,"permalink":"https://blog.42.xyz/2027/01/02/2027-01-02-gamedevday155/","path":"2027/01/02/2027-01-02-gamedevday155/","title":"GameDev Day 155"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>GameDev Day 155 | 钢铁是怎样没有炼成的</title>
+  
+
+
+
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="Toggle navigation bar" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">钢铁是怎样没有炼成的</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">什么都做不好，图书馆管理员，废柴，悲观主义者</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="Search" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags<span class="badge">847</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>Categories<span class="badge">10</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">457</span></a></li><li class="menu-item menu-item-photos"><a href="/media/" rel="section"><i class="fa fa-images fa-fw"></i>Photos</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          Table of Contents
+        </li>
+        <li class="sidebar-nav-overview">
+          Overview
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Roy Wang"
+      src="/images/avatar.jpg">
+  <p class="site-author-name" itemprop="name">Roy Wang</p>
+  <div class="site-description" itemprop="description">80后，在上海、杭州、苏州</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">457</span>
+          <span class="site-state-item-name">posts</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">10</span>
+        <span class="site-state-item-name">categories</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">847</span>
+        <span class="site-state-item-name">tags</span></a>
+      </div>
+  </nav>
+</div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-Hans">
+    <link itemprop="mainEntityOfPage" href="https://blog.42.xyz/2027/01/02/2027-01-02-gamedevday155/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.jpg">
+      <meta itemprop="name" content="Roy Wang">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="钢铁是怎样没有炼成的">
+      <meta itemprop="description" content="80后，在上海、杭州、苏州">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="GameDev Day 155 | 钢铁是怎样没有炼成的">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          GameDev Day 155
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">Posted on</span>
+
+      <time title="Created: 2027-01-02 18:28:00" itemprop="dateCreated datePublished" datetime="2027-01-02T18:28:00+08:00">2027-01-02</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">In</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Game/" itemprop="url" rel="index"><span itemprop="name">Game</span></a>
+        </span>
+          , 
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Wuxia/" itemprop="url" rel="index"><span itemprop="name">Wuxia</span></a>
+        </span>
+    </span>
+
+  
+    
+      <span class="post-meta-item">
+        <a href="#comments" itemprop="discussionUrl">评论 <span class="waline-comment-count" itemprop="commentCount"></span></a>
+      </span>
+    
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>我在<a href="https://blog.42.xyz/2026/12/29/2026-12-29-gamedevday151/">前几天的博客</a>里贴了四张北海城南门的图，春夏秋冬各一张。</p>
+<p>今天光是北海城的旧截图，就删了2046张，原来占了4.57GB。</p>
+<p>上午九点多，放《习武两百年》工程的那块硬盘只剩下1.5GB了。我花了不少时间，跟Codex一起清理硬盘。</p>
+<p>之前做四季的时候，每改一次地图，就让程序在游戏里截一批图。今天清理北海城的截图，每轮返工最后一次实测的图都留了下来。</p>
+<p>我翻了一下，其中有一次实测就存了72张图。</p>
+<p>怎么会有这么多？我照着文件名算了一下。</p>
+<p>同一个地方，光冬天就有两张图，一张叫“反馈1冬.png”，另一张叫“反馈1复开冬.png”。地图重新打开以后，还要看看冬天的样子跟刚才是不是一样。</p>
+<p>春夏秋冬各一张，雪景单独一张，算上冬天多截的那张，一个地方就有6张了。</p>
+<table>
+<thead>
+<tr>
+<th align="center">春天</th>
+<th align="center">夏天</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"><img src="/images/gamedevday155/street-spring.webp" alt="北海城内街的春天"></td>
+<td align="center"><img src="/images/gamedevday155/street-summer.webp" alt="北海城内街的夏天"></td>
+</tr>
+<tr>
+<td align="center">秋天</td>
+<td align="center">冬天</td>
+</tr>
+<tr>
+<td align="center"><img src="/images/gamedevday155/street-autumn.webp" alt="北海城内街的秋天"></td>
+<td align="center"><img src="/images/gamedevday155/street-winter.webp" alt="北海城内街的冬天"></td>
+</tr>
+<tr>
+<td align="center">下雪后</td>
+<td align="center">冬天（重新打开地图后）</td>
+</tr>
+<tr>
+<td align="center"><img src="/images/gamedevday155/street-snow.webp" alt="下雪后的北海城内街"></td>
+<td align="center"><img src="/images/gamedevday155/street-winter.webp" alt="重新打开地图后的北海城内街冬景"></td>
+</tr>
+</tbody></table>
+<p>内街、西院、东边的台阶这些地方，一共要看7处。再加上北海城的全景，8个地方各截6张，一共48张。</p>
+<p>还有24张呢？</p>
+<p>再往下翻，整张北海城的地图又分成了12块，每块春天和冬天各截一张，12块就是24张。加上前面的48张，正好72张。</p>
+<p>有几张北海城春天和冬天的旧图，我今天也特意留了下来。当初记那几个毛病的时候，用的就是这几张图。</p>
+<p>昨天的返工记录里，正好有一条说的是北海城南门。墙脚的草退掉以后，原来被草挡着的地方，是拿同一堵灰砖墙上露在外面的砖纹补的。</p>
+<p>以前的截图，我觉得最值得留的，倒是改之前的那一张。</p>
+<p>今天要是再贴北海城南门的四季图，我还想多贴一张。就想给大家看看，那几块砖还没补上去的时候，墙脚是什么样子。</p>
+<p><img src="/images/gamedevday155/beihai-south-gate.jpg" alt="北海城南门，夏天的墙脚和冬天补砖前后"></p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/DayX/" rel="tag"># DayX</a>
+              <a href="/tags/%E4%B9%A0%E6%AD%A6%E4%B8%A4%E7%99%BE%E5%B9%B4/" rel="tag"># 习武两百年</a>
+              <a href="/tags/Godot/" rel="tag"># Godot</a>
+              <a href="/tags/Codex/" rel="tag"># Codex</a>
+              <a href="/tags/Game-Dev/" rel="tag"># Game Dev</a>
+              <a href="/tags/%E5%9C%B0%E5%9B%BE/" rel="tag"># 地图</a>
+              <a href="/tags/%E5%9B%9B%E5%AD%A3/" rel="tag"># 四季</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2027/01/01/2027-01-01-gamedevday154/" rel="prev" title="GameDev Day 154">
+                  <i class="fa fa-angle-left"></i> GameDev Day 154
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+    
+    
+      <section class="comments" id="comments" aria-labelledby="comments-heading">
+        <h2 id="comments-heading">写评论</h2>
+        <link rel="stylesheet" href="/vendor/waline/3.18.0/waline.css">
+        <style>
+          #waline { --waline-theme-color: #444; --waline-active-color: #111; }
+          #waline a { border-bottom: 0; }
+          #comments-heading { font-size: 1.25rem; font-weight: 500; }
+          @media (prefers-color-scheme: dark) {
+            #waline { --waline-theme-color: #b8c6d4; --waline-active-color: #e1e7ed; }
+            #waline .wl-btn.primary { color: #222; }
+          }
+        </style>
+        <div id="waline" data-server="https://comment.42.xyz" data-client="/vendor/waline/3.18.0/waline.js">正在加载评论…</div>
+        <noscript>请启用 JavaScript 查看评论。</noscript>
+        <script type="module" src="/js/blog-comments.js"></script>
+      </section>
+    
+  
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2027</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Roy Wang</span>
+  </div>
+  <div class="powered-by">Powered by <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a>
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="Back to top">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
+<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/motion.js"></script><script src="/js/sidebar.js"></script><script src="/js/next-boot.js"></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+</body>
+</html>
